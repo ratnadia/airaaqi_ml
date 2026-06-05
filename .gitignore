@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+notebooks/
+
+# Plotly
+plots/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+data/station_hour.csv
+data/city_hour.csv
+data/station_day.csv
